@@ -6,6 +6,8 @@ AI-powered developer toolkit built with Node.js, TypeScript, and OpenAI API.
 
 - **Test Scenario Generator** — Generates Playwright test code from natural language descriptions
 - **Log Analyzer** — Analyzes error logs and explains what went wrong, why, and how to fix it
+- **Code Reviewer** — Analyzes code and provides feedback on quality, bugs, performance, and security vulnerabilities
+
 
 ## Tech Stack
 
