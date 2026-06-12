@@ -3,9 +3,11 @@ import { generateTestScenario } from "./testGenerator.js";
 import { analyzeLog } from "./logAnalyzer.js";
 import { reviewCode } from "./codeReviewer.js";
 import "dotenv/config";
+import swaggerUi from "swagger-ui-express";
+import { swaggerSpec } from "./swagger.js";
 const app = express();
 app.use(express.json());
-
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 app.post("/generate-test", async (req, res) => {
   try {
     const { description } = req.body;
